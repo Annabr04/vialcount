@@ -116,6 +116,7 @@ fun VialcountApp(model: CountViewModel = viewModel()) {
             Column {
                 Text("Vialcount", style = MaterialTheme.typography.titleLarge, fontWeight = FontWeight.SemiBold)
                 Text("Cycle count · training data", color = Muted, style = MaterialTheme.typography.bodySmall)
+                Text("Completed: ${CycleCount.completedLineCount(model.lines)}", color = Muted, style = MaterialTheme.typography.bodySmall)
             }
             TextButton(onClick = model::toggleRole) {
                 Text(if (model.role == Role.TECH) "Tech" else "Lead")
